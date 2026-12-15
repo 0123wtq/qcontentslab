@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://0123wtq.github.io/qcontentslab/sitemap.xml

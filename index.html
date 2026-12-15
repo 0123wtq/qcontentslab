@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>큐콘텐츠랩 | 소상공인 홈페이지·숏폼·디자인 제작 스튜디오</title>
+<meta name="description" content="큐콘텐츠랩은 동네 가게와 1인 사업자의 온라인 첫 화면을 만듭니다. 원페이지 홈페이지, 매장 홍보 숏폼, 블로그·리뷰 관리, 전단지 디자인, 업무 자동화까지 — 크몽에서 8개 서비스를 판매 중입니다.">
+<meta name="keywords" content="홈페이지 제작, 랜딩페이지, 소상공인 홈페이지, 매장 숏폼, 릴스 제작, 전단지 디자인, 업무 자동화, 큐콘텐츠랩">
+<meta name="author" content="큐콘텐츠랩">
+<meta name="theme-color" content="#FBF8F4">
+<link rel="canonical" href="https://0123wtq.github.io/qcontentslab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="큐콘텐츠랩">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="큐콘텐츠랩 | 소상공인 홈페이지·숏폼·디자인 제작 스튜디오">
+<meta property="og:description" content="가게의 첫인상을, 홈페이지 한 장으로. 원페이지 홈페이지 3만 원부터 · 홈페이지 3일 이내 완료 · 크몽 정식 판매.">
+<meta property="og:url" content="https://0123wtq.github.io/qcontentslab/">
+<meta property="og:image" content="https://0123wtq.github.io/qcontentslab/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171410'/%3E%3Cpath d='M32 15a17 17 0 1 0 11.7 29.3L50 51l-3.8-6.1' fill='none' stroke='%23FBF8F4' stroke-width='6.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "큐콘텐츠랩",
+  "alternateName": "Q Contents Lab",
+  "url": "https://0123wtq.github.io/qcontentslab/",
+  "email": "worldtripperq@gmail.com",
+  "founder": { "@type": "Person", "name": "김규" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "테헤란로64길 9",
+    "addressLocality": "강남구",
+    "addressRegion": "서울특별시",
+    "addressCountry": "KR"
+  },
+  "areaServed": "KR",
+  "description": "소상공인·1인 사업자를 위한 원페이지 홈페이지, 매장 홍보 숏폼, 블로그·리뷰 관리, 인쇄물 디자인, 업무 자동화 제작 스튜디오.",
+  "sameAs": [
+    "https://www.instagram.com/qcontentslab/",
+    "https://kmong.com/@큐콘텐츠랩"
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#171410; --body:#544C44; --muted:#8B8177; --paper:#FBF8F4; --card:#FFFFFF;
+    --line:#E9E1D7; --line-soft:#F1EBE2; --accent:#D9432A; --accent-ink:#B8341E;
+    --accent-soft:#FBEBE5; --dark:#151210; --dark-2:#1E1A16;
+    --radius:20px;
+    --shadow-sm:0 1px 2px rgba(40,28,16,.04), 0 6px 20px rgba(40,28,16,.04);
+    --shadow-md:0 2px 6px rgba(40,28,16,.05), 0 18px 44px rgba(40,28,16,.07);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px; line-height:1.65; letter-spacing:-0.01em; word-break:keep-all;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%; display:block}
+  a{color:inherit; text-decoration:none}
+  button{font:inherit; color:inherit}
+  h1,h2,h3,h4,p{margin:0}
+  ::selection{background:var(--accent); color:#fff}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+
+  .wrap{width:100%; max-width:1140px; margin:0 auto; padding:0 24px}
+  .skip{position:absolute; left:-9999px; top:0; background:var(--ink); color:#fff; padding:12px 18px; border-radius:0 0 12px 0; z-index:99}
+  .skip:focus{left:0}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,248,244,.82); backdrop-filter:saturate(160%) blur(14px); -webkit-backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid transparent; transition:border-color .25s ease, box-shadow .25s ease;
+  }
+  .site-header.is-stuck{border-bottom-color:var(--line); box-shadow:0 1px 0 rgba(255,255,255,.6) inset}
+  .header-inner{display:flex; align-items:center; justify-content:space-between; gap:20px; height:72px}
+  .brand{display:flex; align-items:center; gap:11px; flex:none}
+  .brand-mark{
+    width:34px; height:34px; border-radius:10px; background:var(--ink); color:#FBF8F4; flex:none;
+    display:grid; place-items:center; font-size:16px; font-weight:800; letter-spacing:-.02em;
+  }
+  .brand-text{display:flex; flex-direction:column; line-height:1.15}
+  .brand-text b{font-size:16px; font-weight:800; letter-spacing:-.02em}
+  .brand-text span{font-size:10px; font-weight:600; letter-spacing:.14em; color:var(--muted); text-transform:uppercase}
+  .nav{display:flex; align-items:center; gap:30px}
+  .nav a{font-size:14.5px; font-weight:600; color:var(--body); position:relative; padding:4px 0}
+  .nav a::after{content:""; position:absolute; left:0; right:100%; bottom:-1px; height:2px; background:var(--accent); transition:right .28s ease}
+  .nav a:hover{color:var(--ink)}
+  .nav a:hover::after{right:0}
+  .header-cta{display:flex; align-items:center; gap:9px; height:42px; padding:0 18px; border-radius:999px;
+    background:var(--ink); color:#FBF8F4; font-size:14px; font-weight:700; letter-spacing:-.01em;
+    transition:transform .2s ease, background .2s ease}
+  .header-cta:hover{background:var(--accent); transform:translateY(-1px)}
+  .header-cta svg{width:14px; height:14px}
+
+  /* ---------- buttons ---------- */
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; height:54px; padding:0 26px;
+    border-radius:14px; font-size:15.5px; font-weight:700; letter-spacing:-.015em; border:1px solid transparent;
+    transition:transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease; cursor:pointer}
+  .btn svg{width:16px; height:16px; flex:none}
+  .btn-primary{background:var(--accent); color:#fff; box-shadow:0 10px 24px rgba(217,67,42,.22)}
+  .btn-primary:hover{background:var(--accent-ink); transform:translateY(-2px); box-shadow:0 14px 30px rgba(217,67,42,.26)}
+  .btn-ghost{background:#fff; border-color:var(--line); color:var(--ink)}
+  .btn-ghost:hover{border-color:#CFC4B6; transform:translateY(-2px)}
+  .btn-dark{background:var(--ink); color:#FBF8F4}
+  .btn-dark:hover{background:#000; transform:translateY(-2px)}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative; overflow:hidden; padding:76px 0 84px}
+  .hero::before{
+    content:""; position:absolute; inset:-20% -10% auto -10%; height:720px; pointer-events:none;
+    background:
+      radial-gradient(52% 46% at 78% 18%, rgba(217,67,42,.13) 0%, rgba(217,67,42,0) 68%),
+      radial-gradient(46% 40% at 12% 6%, rgba(214,168,86,.16) 0%, rgba(214,168,86,0) 70%);
+  }
+  .hero-inner{position:relative; display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center}
+  .eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:700; letter-spacing:.02em;
+    color:var(--accent-ink); background:var(--accent-soft); padding:7px 13px; border-radius:999px}
+  .eyebrow .dot{width:6px; height:6px; border-radius:50%; background:var(--accent)}
+  .hero h1{margin-top:22px; font-size:clamp(34px,4.4vw,56px); line-height:1.22; font-weight:800; letter-spacing:-.045em}
+  .hero h1 em{font-style:normal; position:relative; color:var(--accent); white-space:nowrap}
+  .hero h1 em::after{content:""; position:absolute; left:0; right:0; bottom:.06em; height:.16em; background:rgba(217,67,42,.16); border-radius:3px; z-index:-1}
+  .hero-lead{margin-top:22px; font-size:17px; line-height:1.75; color:var(--body); max-width:30em}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:32px}
+  .hero-facts{display:flex; flex-wrap:wrap; gap:14px 26px; margin-top:34px; padding-top:26px; border-top:1px solid var(--line)}
+  .fact{display:flex; align-items:baseline; gap:7px; font-size:13.5px; color:var(--muted)}
+  .fact b{font-size:14.5px; font-weight:800; color:var(--ink); letter-spacing:-.02em}
+
+  /* hero mockup */
+  .mockup{position:relative; display:flex; justify-content:center}
+  .browser{
+    width:100%; max-width:470px; border-radius:16px; background:#fff; border:1px solid var(--line);
+    box-shadow:var(--shadow-md); overflow:hidden; transform:rotate(-1.4deg);
+  }
+  .browser-bar{display:flex; align-items:center; gap:6px; height:34px; padding:0 12px; background:#F6F1EA; border-bottom:1px solid var(--line-soft)}
+  .browser-bar i{width:8px; height:8px; border-radius:50%; background:#DFD4C6}
+  .browser-bar span{margin-left:8px; font-size:10.5px; color:#A79C8F; letter-spacing:.02em}
+  .browser-body{padding:18px 18px 22px}
+  .m-nav{display:flex; align-items:center; gap:8px; padding-bottom:14px; border-bottom:1px solid var(--line-soft)}
+  .m-logo{width:52px; height:9px; border-radius:99px; background:var(--ink); opacity:.85}
+  .m-nav .m-l{width:26px; height:7px; border-radius:99px; background:#E3DACE}
+  .m-nav .m-l:nth-of-type(2){margin-left:auto}
+  .m-cta{margin-left:6px; width:44px; height:16px; border-radius:99px; background:var(--accent)}
+  .m-hero{margin-top:18px}
+  .m-kicker{width:70px; height:7px; border-radius:99px; background:var(--accent-soft)}
+  .m-title{margin-top:10px; font-size:17px; font-weight:800; line-height:1.35; letter-spacing:-.04em; color:var(--ink)}
+  .m-title small{display:block; font-size:11px; font-weight:500; color:var(--muted); letter-spacing:0; margin-top:8px; line-height:1.6}
+  .m-actions{display:flex; gap:7px; margin-top:14px}
+  .m-actions i{display:block; height:22px; border-radius:7px; background:var(--ink); width:62px}
+  .m-actions i+i{background:#F1EBE2; width:52px}
+  .m-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:18px}
+  .m-card{height:64px; border-radius:10px; border:1px solid var(--line-soft); background:linear-gradient(180deg,#FDFBF8,#F7F2EB)}
+  .m-card:nth-child(2){background:linear-gradient(180deg,#FBEDE8,#F7E3DB)}
+  .mockup .float{
+    position:absolute; right:-6px; bottom:-18px; background:#fff; border:1px solid var(--line); border-radius:14px;
+    padding:11px 14px; box-shadow:var(--shadow-md); display:flex; align-items:center; gap:9px; font-size:12.5px; font-weight:700;
+  }
+  .mockup .float .tick{width:22px; height:22px; border-radius:50%; background:#EDF6EE; color:#3E8A52; display:grid; place-items:center; flex:none}
+  .mockup .float .tick svg{width:12px; height:12px}
+
+  /* ---------- section basics ---------- */
+  section{position:relative}
+  .sec{padding:96px 0}
+  .sec-alt{background:#fff; border-top:1px solid var(--line-soft); border-bottom:1px solid var(--line-soft)}
+  .sec-head{max-width:640px}
+  .kicker{display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--accent)}
+  .kicker::before{content:""; width:22px; height:2px; background:var(--accent); display:block}
+  .sec-head h2{margin-top:16px; font-size:clamp(26px,3.2vw,38px); line-height:1.3; font-weight:800; letter-spacing:-.04em}
+  .sec-head p{margin-top:14px; font-size:16px; line-height:1.75; color:var(--body)}
+
+  /* ---------- work ---------- */
+  .work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:26px; margin-top:44px}
+  .case{
+    display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    overflow:hidden; box-shadow:var(--shadow-sm); transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .case:hover{transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:#DCD1C3}
+  .case-media{position:relative; height:330px; overflow:hidden; display:grid; place-items:center;
+    background:linear-gradient(160deg,#F7F1E8 0%,#F1E8DD 100%); border-bottom:1px solid var(--line-soft)}
+  .case-media::after{content:""; position:absolute; inset:0; background:radial-gradient(120% 80% at 50% 0%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%); pointer-events:none}
+  .phone{
+    position:relative; width:158px; height:300px; margin-top:44px; border-radius:26px; padding:6px; background:#151210;
+    box-shadow:0 18px 40px rgba(40,28,16,.22); overflow:hidden;
+  }
+  .phone::before{content:""; position:absolute; top:9px; left:50%; transform:translateX(-50%); width:52px; height:13px; border-radius:99px; background:#151210; z-index:2}
+  .phone img{width:100%; height:100%; object-fit:cover; object-position:top center; border-radius:20px}
+  .shot{width:calc(100% - 56px); border-radius:10px; overflow:hidden; border:1px solid rgba(0,0,0,.08); box-shadow:0 16px 36px rgba(40,28,16,.16); background:#fff}
+  .shot img{width:100%; height:auto; display:block}
+  .shot-top{margin-top:30px; align-self:start; margin-top:44px}
+  .case-body{padding:26px 28px 28px; display:flex; flex-direction:column; flex:1}
+  .case-tags{display:flex; flex-wrap:wrap; gap:6px}
+  .tag{font-size:11.5px; font-weight:700; color:var(--body); background:#F6F1EA; border:1px solid var(--line-soft); padding:4px 9px; border-radius:999px}
+  .case h3{margin-top:14px; font-size:21px; font-weight:800; letter-spacing:-.035em}
+  .case p{margin-top:9px; font-size:14.5px; line-height:1.7; color:var(--body)}
+  .case-link{margin-top:auto; padding-top:20px; display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:800; color:var(--accent-ink)}
+  .case-link svg{width:14px; height:14px; transition:transform .2s ease}
+  .case:hover .case-link svg{transform:translate(2px,-2px)}
+  .work-note{margin-top:26px; display:flex; align-items:flex-start; gap:10px; font-size:13.5px; color:var(--muted); line-height:1.7}
+  .work-note svg{width:16px; height:16px; flex:none; margin-top:3px; color:#B3A897}
+
+  /* ---------- services ---------- */
+  .svc-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:44px}
+  .svc{
+    position:relative; display:flex; flex-direction:column; padding:24px 22px 22px; background:var(--card);
+    border:1px solid var(--line); border-radius:16px; transition:transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+  }
+  .svc:hover{transform:translateY(-4px); border-color:#DBCFC0; box-shadow:var(--shadow-sm)}
+  .svc-no{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:#B9AE9F}
+  .svc-cat{position:absolute; top:20px; right:20px; font-size:10.5px; font-weight:800; letter-spacing:.02em; color:var(--accent-ink);
+    background:var(--accent-soft); padding:3px 8px; border-radius:999px}
+  .svc h3{margin-top:16px; font-size:17px; font-weight:800; line-height:1.4; letter-spacing:-.03em}
+  .svc p{margin-top:9px; font-size:13.5px; line-height:1.65; color:var(--body); flex:1}
+  .svc-foot{margin-top:18px; padding-top:14px; border-top:1px solid var(--line-soft); display:flex; align-items:center; justify-content:space-between; gap:10px}
+  .svc-price{font-size:14px; font-weight:800; letter-spacing:-.02em}
+  .svc-price small{font-size:11.5px; font-weight:600; color:var(--muted); margin-left:2px}
+  .svc-go{display:inline-flex; align-items:center; gap:4px; font-size:12px; font-weight:800; color:var(--accent-ink)}
+  .svc-go svg{width:12px; height:12px; transition:transform .2s ease}
+  .svc:hover .svc-go svg{transform:translate(2px,-2px)}
+  .svc-note{margin-top:24px; font-size:13px; color:var(--muted); line-height:1.7}
+  .svc-note a{color:var(--accent-ink); font-weight:700; text-decoration:underline; text-underline-offset:3px}
+
+  /* ---------- process ---------- */
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:48px; border-top:1px solid var(--line)}
+  .step{padding:28px 22px 0 0; border-right:1px solid var(--line); position:relative}
+  .step:last-child{border-right:0}
+  .step:not(:first-child){padding-left:26px}
+  .step-no{font-size:12px; font-weight:800; letter-spacing:.1em; color:var(--accent)}
+  .step h3{margin-top:12px; font-size:17px; font-weight:800; letter-spacing:-.03em}
+  .step p{margin-top:9px; font-size:13.5px; line-height:1.7; color:var(--body)}
+  .step::before{content:""; position:absolute; top:-1px; left:0; width:0; height:1px; background:var(--accent); transition:width .5s ease}
+  .step.is-shown::before{width:100%}
+  .process-note{margin-top:34px; display:inline-flex; align-items:center; gap:9px; font-size:13.5px; color:var(--body);
+    background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 16px}
+  .process-note svg{width:15px; height:15px; color:var(--accent); flex:none}
+
+  /* ---------- faq ---------- */
+  .faq{margin-top:40px; border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none; cursor:pointer; display:flex; align-items:flex-start; gap:14px; padding:22px 4px;
+    font-size:16px; font-weight:700; letter-spacing:-.02em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .q{font-size:12px; font-weight:800; color:var(--accent); padding-top:3px; flex:none}
+  .faq summary .ico{margin-left:auto; flex:none; width:20px; height:20px; position:relative; margin-top:2px}
+  .faq summary .ico::before,.faq summary .ico::after{content:""; position:absolute; inset:50% 0 auto 0; height:1.5px; background:var(--muted); transition:transform .25s ease}
+  .faq summary .ico::after{transform:rotate(90deg)}
+  .faq details[open] summary .ico::after{transform:rotate(0)}
+  .faq .a{padding:0 4px 24px 38px; font-size:14.5px; line-height:1.8; color:var(--body); max-width:70ch}
+  .faq .a a{color:var(--accent-ink); font-weight:700; text-decoration:underline; text-underline-offset:3px}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--dark); color:#F6F1EA; padding:88px 0 76px; position:relative; overflow:hidden}
+  .contact::before{content:""; position:absolute; inset:auto -10% -40% 40%; height:520px;
+    background:radial-gradient(50% 50% at 50% 50%, rgba(217,67,42,.34), rgba(217,67,42,0) 70%); pointer-events:none}
+  .contact-inner{position:relative; display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center}
+  .contact .kicker{color:#F0A18D}
+  .contact .kicker::before{background:#F0A18D}
+  .contact h2{margin-top:16px; font-size:clamp(26px,3.4vw,40px); line-height:1.3; font-weight:800; letter-spacing:-.04em}
+  .contact p{margin-top:16px; font-size:15.5px; line-height:1.75; color:#C9BFB2; max-width:34em}
+  .contact-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:30px}
+  .contact .btn-ghost{background:transparent; border-color:rgba(255,255,255,.22); color:#F6F1EA}
+  .contact .btn-ghost:hover{border-color:rgba(255,255,255,.5)}
+  .contact-card{background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:18px; padding:28px}
+  .contact-card h3{font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#9F9488}
+  .contact-rows{margin-top:16px; display:grid; gap:2px}
+  .contact-row{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; border-bottom:1px solid rgba(255,255,255,.08);
+    font-size:14.5px}
+  .contact-row:last-child{border-bottom:0}
+  .contact-row span{color:#9F9488; font-size:12.5px; font-weight:700; letter-spacing:.04em; flex:none}
+  .contact-row a,.contact-row b{font-weight:700; color:#F6F1EA; text-align:right; overflow-wrap:anywhere}
+  .contact-row a:hover{color:#F0A18D}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:var(--dark-2); color:#A79C90; padding:44px 0 40px; font-size:12.5px; line-height:1.85}
+  .footer-top{display:flex; flex-wrap:wrap; gap:22px; justify-content:space-between; align-items:flex-start}
+  .footer-brand{display:flex; align-items:center; gap:10px; color:#EDE6DC}
+  .footer-brand .brand-mark{background:#F6F1EA; color:#171410; width:30px; height:30px; border-radius:9px; font-size:14px}
+  .footer-brand b{font-size:14.5px; font-weight:800; letter-spacing:-.02em}
+  .footer-links{display:flex; flex-wrap:wrap; gap:18px}
+  .footer-links a,.footer-links button{font-size:12.5px; font-weight:700; color:#C0B5A8; background:none; border:0; padding:0; cursor:pointer}
+  .footer-links a:hover,.footer-links button:hover{color:#fff; text-decoration:underline; text-underline-offset:3px}
+  .biz-info{margin-top:26px; padding-top:22px; border-top:1px solid rgba(255,255,255,.09); display:grid; gap:5px}
+  .biz-info .row{display:flex; flex-wrap:wrap; gap:6px 14px}
+  .biz-info b{color:#D6CCC0; font-weight:700}
+  .copyright{margin-top:20px; color:#7C7268; font-size:11.5px; letter-spacing:.01em}
+
+  /* ---------- modal ---------- */
+  dialog{width:min(720px,calc(100% - 32px)); max-height:82vh; padding:0; border:0; border-radius:18px; background:#fff; color:var(--ink);
+    box-shadow:0 40px 90px rgba(20,12,4,.35)}
+  dialog::backdrop{background:rgba(23,20,16,.55); backdrop-filter:blur(3px)}
+  .dlg-head{position:sticky; top:0; display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:20px 24px; background:#fff; border-bottom:1px solid var(--line-soft)}
+  .dlg-head h2{font-size:17px; font-weight:800; letter-spacing:-.02em}
+  .dlg-close{width:34px; height:34px; border-radius:9px; border:1px solid var(--line); background:#fff; display:grid; place-items:center; cursor:pointer; flex:none}
+  .dlg-close:hover{background:#F7F2EB}
+  .dlg-close svg{width:15px; height:15px}
+  .dlg-body{padding:24px; font-size:13.5px; line-height:1.85; color:var(--body); overflow-y:auto; max-height:calc(82vh - 75px)}
+  .dlg-body h3{font-size:14px; font-weight:800; color:var(--ink); margin:22px 0 8px}
+  .dlg-body h3:first-child{margin-top:0}
+  .dlg-body p{margin:0 0 8px}
+  .dlg-body ol,.dlg-body ul{margin:0 0 8px; padding-left:18px}
+  .dlg-body li{margin:4px 0}
+  .dlg-body table{width:100%; border-collapse:collapse; margin:8px 0 12px; font-size:12.5px}
+  .dlg-body th,.dlg-body td{border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top}
+  .dlg-body th{background:#F8F4EE; font-weight:800; color:var(--ink); white-space:nowrap}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s cubic-bezier(.22,.61,.36,1), transform .7s cubic-bezier(.22,.61,.36,1)}
+  .reveal.is-shown{opacity:1; transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal,.step::before{transition:none !important; opacity:1 !important; transform:none !important}
+    .case:hover,.svc:hover,.btn:hover,.header-cta:hover{transform:none !important}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1040px){
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .hero-inner{gap:40px}
+  }
+  @media (max-width:900px){
+    .sec{padding:76px 0}
+    .hero{padding:52px 0 64px}
+    .hero-inner{grid-template-columns:1fr; gap:44px}
+    .hero-lead{max-width:none}
+    .mockup{order:2}
+    .browser{transform:none; max-width:100%}
+    .mockup .float{right:8px; bottom:-14px}
+    .work-grid{grid-template-columns:1fr; gap:20px}
+    .steps{grid-template-columns:repeat(2,1fr); gap:0}
+    .step{padding:24px 20px; border-bottom:1px solid var(--line)}
+    .step:nth-child(2n){border-right:0}
+    .step:nth-child(2n+1){padding-left:0}
+    .contact-inner{grid-template-columns:1fr; gap:36px}
+  }
+  @media (max-width:780px){
+    .nav{display:none}
+    .header-inner{height:64px}
+    .header-cta{height:38px; padding:0 15px; font-size:13px}
+    .case-media{height:280px}
+    .phone{height:256px; width:136px; margin-top:40px}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 20px}
+    .hero h1{font-size:32px}
+    .hero-lead{font-size:15.5px}
+    .hero-actions .btn{flex:1 1 auto; min-width:0}
+    .hero-facts{gap:10px 18px}
+    .fact{font-size:12.5px}
+    .svc-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .step{border-right:0; padding:22px 0}
+    .step:not(:first-child){padding-left:0}
+    .sec-head h2{font-size:25px}
+    .case-body{padding:22px 20px 24px}
+    .case-media{height:250px}
+    .phone{height:224px; width:120px; margin-top:38px}
+    .contact{padding:68px 0 60px}
+    .contact-card{padding:22px}
+    .footer-top{flex-direction:column; gap:16px}
+    .dlg-body{padding:20px}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="큐콘텐츠랩 홈으로">
+      <span class="brand-mark" aria-hidden="true">Q</span>
+      <span class="brand-text"><b>큐콘텐츠랩</b><span>Q Contents Lab</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#work">작업 사례</a>
+      <a href="#services">서비스</a>
+      <a href="#process">진행 과정</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#contact">문의</a>
+    </nav>
+    <a class="header-cta" href="https://kmong.com/@%ED%81%90%EC%BD%98%ED%85%90%EC%B8%A0%EB%9E%A9" target="_blank" rel="noopener">
+      크몽에서 보기
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span>소상공인 · 1인 사업자를 위한 제작 스튜디오</span>
+        <h1>가게의 첫인상을,<br><em>홈페이지 한 장</em>으로.</h1>
+        <p class="hero-lead">
+          링크를 받은 손님이 가장 먼저 보는 화면을 만듭니다. 원페이지 홈페이지부터 매장 홍보 숏폼,
+          블로그·리뷰 관리, 전단지 디자인, 업무 자동화까지 — 필요한 것만 담백하게 준비했습니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://kmong.com/gig/855921" target="_blank" rel="noopener">
+            홈페이지 제작 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#services">
+            서비스 8종 한눈에 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+          </a>
+        </div>
+        <div class="hero-facts">
+          <span class="fact"><b>8개</b> 서비스 판매 중</span>
+          <span class="fact">원페이지 <b>3만 원</b>부터</span>
+          <span class="fact">홈페이지 <b>3일 이내</b> 완료</span>
+          <span class="fact">크몽 <b>정식 판매</b></span>
+        </div>
+      </div>
+
+      <div class="mockup" aria-hidden="true">
+        <div class="browser">
+          <div class="browser-bar"><i></i><i></i><i></i><span>가게 홈페이지 예시 · 모바일 우선 1페이지</span></div>
+          <div class="browser-body">
+            <div class="m-nav">
+              <span class="m-logo"></span>
+              <span class="m-l"></span><span class="m-l"></span><span class="m-l"></span>
+              <span class="m-cta"></span>
+            </div>
+            <div class="m-hero">
+              <span class="m-kicker"></span>
+              <div class="m-title">
+                동네 가게의 하루를<br>한 장에 담았습니다
+                <small>메뉴 · 예약 · 오시는 길까지 스크롤 한 번에</small>
+              </div>
+              <div class="m-actions"><i></i><i></i></div>
+            </div>
+            <div class="m-grid"><span class="m-card"></span><span class="m-card"></span><span class="m-card"></span></div>
+          </div>
+        </div>
+        <div class="float">
+          <span class="tick">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>
+          </span>
+          모바일 화면 먼저 확인
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WORK ================= -->
+  <section class="sec sec-alt" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Work</span>
+        <h2>직접 만들고, 지금도 운영 중인 사이트</h2>
+        <p>샘플 이미지가 아니라 실제로 열리는 주소입니다. 카드를 누르면 바로 확인하실 수 있습니다.</p>
+      </div>
+
+      <div class="work-grid">
+        <article class="case reveal">
+          <div class="case-media">
+            <div class="phone">
+              <img src="assets/case-qpick.png" alt="큐픽 링크모음 페이지의 모바일 화면" loading="lazy" width="535" height="910">
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-tags">
+              <span class="tag">1페이지 사이트</span>
+              <span class="tag">모바일 우선</span>
+              <span class="tag">GitHub Pages 배포</span>
+            </div>
+            <h3>큐픽 · Q.PICK 링크모음</h3>
+            <p>릴스에서 소개한 상품 링크를 한 화면에 모은 페이지입니다. 상품 카드·가격·구매 버튼을 정리하고, 매번 내용을 갱신해 운영하고 있습니다.</p>
+            <a class="case-link" href="https://0123wtq.github.io/qpick-links/" target="_blank" rel="noopener">
+              사이트 열기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-media">
+            <div class="shot shot-top">
+              <img src="assets/case-akashic.png" alt="아카식 리포트 웹사이트 첫 화면" loading="lazy" width="1280" height="630">
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-tags">
+              <span class="tag">웹서비스</span>
+              <span class="tag">결제 연동</span>
+              <span class="tag">반응형</span>
+            </div>
+            <h3>아카식 리포트</h3>
+            <p>생년월일로 읽는 맞춤 리포트를 무료로 보여주고, 유료 리포트로 이어지는 사이트입니다. 안내 화면과 결제 동선까지 한 흐름으로 구성했습니다.</p>
+            <a class="case-link" href="https://akashic-report.vercel.app" target="_blank" rel="noopener">
+              사이트 열기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="work-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v4h1"/></svg>
+        지금 보고 계신 이 페이지도 큐콘텐츠랩이 직접 제작해 GitHub Pages로 배포한 사이트입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Services</span>
+        <h2>지금 판매 중인 서비스 8종</h2>
+        <p>모두 크몽에서 주문·결제·진행까지 안전하게 관리됩니다. 카드를 누르면 해당 서비스의 자세한 구성과 가격을 보실 수 있습니다.</p>
+      </div>
+
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <span class="svc-no">01</span>
+          <span class="svc-cat">홈페이지</span>
+          <h3>원페이지 홈페이지·랜딩페이지 제작</h3>
+          <p>모바일에서 먼저 보이는 1페이지 홈페이지. 가게 소개·메뉴·예약·문의를 한 화면에 담습니다.</p>
+          <div class="svc-foot">
+            <span class="svc-price">30,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/855921" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-no">02</span>
+          <span class="svc-cat">영상</span>
+          <h3>매장 홍보 숏폼 릴스 제작</h3>
+          <p>매장의 매력을 15~30초 세로 영상으로. 기획과 편집, 자막까지 한 번에 정리해 드립니다.</p>
+          <div class="svc-foot">
+            <span class="svc-price">39,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/886797" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-no">03</span>
+          <span class="svc-cat">블로그</span>
+          <h3>동네 매장 블로그·리뷰 관리 대행</h3>
+          <p>매장 소식을 꾸준히 올리고 손님 리뷰에 응대하는 일을 대신합니다. 글 소재 정리부터 발행까지.</p>
+          <div class="svc-foot">
+            <span class="svc-price">99,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/890044" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-no">04</span>
+          <span class="svc-cat">디자인</span>
+          <h3>매장 전단지·배너·메뉴판 디자인</h3>
+          <p>전단지·현수막·메뉴판처럼 매장에서 바로 쓰는 인쇄물을 정리된 톤으로 디자인합니다.</p>
+          <div class="svc-foot">
+            <span class="svc-price">19,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/889990" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-no">05</span>
+          <span class="svc-cat">업무</span>
+          <h3>1인 사업자 세무·매출정산 구글시트</h3>
+          <p>매출과 경비를 한 장에 정리하는 구글시트 템플릿. 결제 후 자동으로 전달됩니다.</p>
+          <div class="svc-foot">
+            <span class="svc-price">19,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/861234" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-no">06</span>
+          <span class="svc-cat">자동화</span>
+          <h3>노션·구글시트 업무 자동화</h3>
+          <p>반복되는 정리·집계·알림을 노션과 구글시트 안에서 자동으로 돌아가게 만듭니다.</p>
+          <div class="svc-foot">
+            <span class="svc-price">59,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/886815" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-no">07</span>
+          <span class="svc-cat">출판</span>
+          <h3>전자책 PDF 기획·제작</h3>
+          <p>기획부터 목차·본문·표지 디자인까지, 판매할 수 있는 PDF 전자책 한 권을 만듭니다.</p>
+          <div class="svc-foot">
+            <span class="svc-price">49,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/886526" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-no">08</span>
+          <span class="svc-cat">리포트</span>
+          <h3>1:1 맞춤 사주 리포트 · 아카식</h3>
+          <p>생년월일과 태어난 시간으로 읽는 1:1 맞춤 리포트. 무료로 먼저 읽어보고 결정하실 수 있습니다.</p>
+          <div class="svc-foot">
+            <span class="svc-price">29,000원<small>부터</small></span>
+            <a class="svc-go" href="https://kmong.com/gig/860431" target="_blank" rel="noopener">크몽에서 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="svc-note reveal">
+        표시된 금액은 각 상품의 최저가이며, 실제 작업 범위·수정 횟수·기간은
+        <a href="https://kmong.com/@%ED%81%90%EC%BD%98%ED%85%90%EC%B8%A0%EB%9E%A9" target="_blank" rel="noopener">크몽 프로필</a>의 상품 페이지에 안내된 조건을 따릅니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="sec sec-alt" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Process</span>
+        <h2>주문부터 오픈까지, 네 단계</h2>
+        <p>무엇을 만들지 정하는 일부터 함께합니다. 준비된 자료가 많지 않아도 괜찮습니다.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step-no">STEP 01</span>
+          <h3>문의·요청</h3>
+          <p>가게 소개, 필요한 화면, 참고하고 싶은 사이트를 알려주세요. 크몽 메시지나 이메일로 편하게 보내주시면 됩니다.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-no">STEP 02</span>
+          <h3>구성 확정</h3>
+          <p>들어갈 내용과 분량, 작업 기간을 정리해 안내드립니다. 이 단계에서 범위를 분명히 맞춰두고 시작합니다.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-no">STEP 03</span>
+          <h3>제작</h3>
+          <p>모바일 화면을 먼저 잡고 데스크톱까지 맞춥니다. 상품마다 안내된 기간 안에 초안을 보내드립니다.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-no">STEP 04</span>
+          <h3>수정·오픈</h3>
+          <p>확인해 주신 부분을 반영하고, 링크를 열어 실제로 확인되면 마무리합니다. 이후 수정은 상품 조건에 따릅니다.</p>
+        </div>
+      </div>
+
+      <p class="process-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v6c0 5 3.5 7.5 8 8 4.5-.5 8-3 8-8V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+        모든 주문과 결제는 크몽을 통해 진행되어, 진행 상황과 완료까지 크몽에서 관리됩니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>문의 전에 많이 물어보시는 것</h2>
+      </div>
+
+      <div class="faq reveal">
+        <details>
+          <summary><span class="q">Q</span>홈페이지는 어떤 방식으로 만드나요?<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">직접 코딩한 1페이지 사이트를 만들어 링크로 드립니다. 모바일에서 먼저 보기 좋게 구성하고, 필요하면 보유하신 도메인 연결도 상담 시 함께 확인합니다. 세부 구성과 작업 기간은 <a href="https://kmong.com/gig/855921" target="_blank" rel="noopener">홈페이지 제작 상품 페이지</a>에 안내되어 있습니다.</div>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>수정은 몇 번까지 가능한가요?<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">상품마다 다릅니다. 홈페이지는 상품 페이지에 안내된 수정 횟수 안에서 반영해 드리고, 그 범위를 넘는 변경은 추가 상담으로 안내드립니다. 주문 전에 꼭 확인해 주세요.</div>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>어떤 자료를 준비하면 되나요?<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">가게 이름과 소개, 메뉴·가격, 사진, 연락처·주소·영업시간 정도면 충분합니다. 자료가 적어도 정리하는 것부터 함께 도와드립니다.</div>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>증빙 서류(현금영수증·세금계산서) 발행이 되나요?<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">필요하신 증빙은 주문 전에 미리 문의해 주세요. 주문 방식과 시점에 따라 안내가 달라질 수 있어, 먼저 확인해 드린 뒤 진행합니다.</div>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>상담은 어떻게 하나요?<span class="ico" aria-hidden="true"></span></summary>
+          <div class="a">크몽 메시지, 이메일, 인스타그램 DM 중 편한 곳으로 보내주시면 확인하는 대로 순서대로 답변드립니다. 급한 문의는 크몽 메시지를 권해드립니다.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <div>
+        <span class="kicker">Contact</span>
+        <h2>만들고 싶은 게 있다면,<br>먼저 편하게 물어보세요.</h2>
+        <p>가격이 궁금하거나, 이걸 맡겨도 되는지 모르겠을 때 연락 주셔도 됩니다. 가능한 것과 안 되는 것을 먼저 솔직하게 말씀드립니다.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://kmong.com/@%ED%81%90%EC%BD%98%ED%85%90%EC%B8%A0%EB%9E%A9" target="_blank" rel="noopener">
+            크몽에서 문의하기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="mailto:worldtripperq@gmail.com">이메일 보내기</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>연락처</h3>
+        <div class="contact-rows">
+          <div class="contact-row"><span>이메일</span><a href="mailto:worldtripperq@gmail.com">worldtripperq@gmail.com</a></div>
+          <div class="contact-row"><span>인스타그램</span><a href="https://www.instagram.com/qcontentslab/" target="_blank" rel="noopener">@qcontentslab</a></div>
+          <div class="contact-row"><span>크몽</span><a href="https://kmong.com/@%ED%81%90%EC%BD%98%ED%85%90%EC%B8%A0%EB%9E%A9" target="_blank" rel="noopener">kmong.com/@큐콘텐츠랩</a></div>
+          <div class="contact-row"><span>운영</span><b>큐콘텐츠랩 · 서울 강남구</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="footer-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">Q</span>
+        <b>큐콘텐츠랩 · Q Contents Lab</b>
+      </a>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/qcontentslab/" target="_blank" rel="noopener">인스타그램</a>
+        <a href="https://kmong.com/@%ED%81%90%EC%BD%98%ED%85%90%EC%B8%A0%EB%9E%A9" target="_blank" rel="noopener">크몽</a>
+        <button type="button" data-open="terms">이용약관</button>
+        <button type="button" data-open="privacy">개인정보처리방침</button>
+      </div>
+    </div>
+
+    <div class="biz-info">
+      <div class="row"><span><b>상호</b> 큐콘텐츠랩 (Q Contents Lab)</span><span><b>대표</b> 김규</span><span><b>사업자등록번호</b> 321-31-01569</span></div>
+      <div class="row"><span><b>주소</b> 서울특별시 강남구 테헤란로64길 9</span><span><b>이메일</b> <a href="mailto:worldtripperq@gmail.com" style="color:#D6CCC0">worldtripperq@gmail.com</a></span></div>
+    </div>
+    <p class="copyright">© 2026 큐콘텐츠랩. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ================= MODALS ================= -->
+<dialog id="dlg-terms" aria-labelledby="dlg-terms-title">
+  <div class="dlg-head">
+    <h2 id="dlg-terms-title">이용약관</h2>
+    <button class="dlg-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="dlg-body">
+    <h3>제1조 (목적)</h3>
+    <p>이 약관은 큐콘텐츠랩(이하 "회사")이 제공하는 홈페이지·랜딩페이지 제작, 영상 제작, 디자인, 문서·자동화 제작 등 콘텐츠 제작 용역(이하 "서비스")의 이용과 관련하여 회사와 이용자 간의 권리·의무를 정하는 것을 목적으로 합니다.</p>
+
+    <h3>제2조 (서비스의 내용)</h3>
+    <p>서비스의 종류, 제공 내용, 작업 기간, 수정 횟수, 금액은 각 서비스의 판매 페이지(크몽 등 외부 플랫폼 포함)에 안내된 내용을 따릅니다. 안내된 범위를 넘는 작업은 별도 협의 후 진행합니다.</p>
+
+    <h3>제3조 (계약의 성립 및 결제)</h3>
+    <ol>
+      <li>서비스 이용 계약은 이용자의 주문 및 결제가 확인된 시점에 성립합니다.</li>
+      <li>결제는 크몽 등 회사가 안내한 플랫폼의 절차를 통해 이루어지며, 해당 플랫폼의 정책이 함께 적용됩니다.</li>
+    </ol>
+
+    <h3>제4조 (작업의 진행과 협조)</h3>
+    <ol>
+      <li>이용자는 원활한 작업을 위해 필요한 자료(텍스트, 이미지, 로고 등)를 제공하고, 초안 확인 및 피드백에 협조합니다.</li>
+      <li>이용자의 자료 제공이나 확인이 지연되면 작업 기간이 그만큼 순연될 수 있습니다.</li>
+    </ol>
+
+    <h3>제5조 (지식재산권)</h3>
+    <ol>
+      <li>이용자가 제공한 자료의 권리는 이용자에게 있습니다. 이용자는 해당 자료에 대한 정당한 권리를 보유하고 있음을 보증합니다.</li>
+      <li>작업 결과물의 사용권은 대금 결제가 완료된 후 이용자에게 부여됩니다.</li>
+      <li>회사는 완성된 작업물을 포트폴리오 목적으로 사용할 수 있습니다. 다만 이용자가 사전에 서면(메시지 포함)으로 거절한 경우에는 사용하지 않습니다.</li>
+    </ol>
+
+    <h3>제6조 (환불 및 취소)</h3>
+    <p>환불과 취소는 결제가 이루어진 플랫폼(크몽 등)의 정책과 진행 단계에 따라 처리합니다. 작업이 이미 상당 부분 진행된 경우에는 진행 정도에 따라 환불 금액이 조정될 수 있습니다.</p>
+
+    <h3>제7조 (서비스의 한계)</h3>
+    <p>회사는 안내된 범위 안에서 성실하게 작업합니다. 다만 검색 순위, 매출, 조회수, 심사 통과 등 외부 요인에 따른 결과를 보장하지 않습니다.</p>
+
+    <h3>제8조 (책임의 제한)</h3>
+    <p>천재지변, 플랫폼 장애, 이용자의 귀책 사유 등 회사가 통제할 수 없는 사유로 발생한 지연이나 손해에 대해서는 책임을 지지 않습니다.</p>
+
+    <h3>제9조 (분쟁의 해결)</h3>
+    <p>이 약관과 관련한 분쟁은 대한민국 법률을 적용하며, 관할 법원은 민사소송법에 따릅니다.</p>
+
+    <p style="margin-top:18px;color:#8B8177">공고일: 2026년 12월 15일 · 시행일: 2026년 12월 15일</p>
+  </div>
+</dialog>
+
+<dialog id="dlg-privacy" aria-labelledby="dlg-privacy-title">
+  <div class="dlg-head">
+    <h2 id="dlg-privacy-title">개인정보처리방침</h2>
+    <button class="dlg-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="dlg-body">
+    <p>큐콘텐츠랩(이하 "회사")은 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 방침은 회사가 어떤 정보를 어떤 목적으로 받고, 어떻게 보관하고 파기하는지 안내합니다.</p>
+
+    <h3>1. 수집하는 개인정보의 항목</h3>
+    <table>
+      <tr><th>구분</th><th>항목</th></tr>
+      <tr><td>문의 시</td><td>이름(또는 상호), 연락처, 이메일 주소, 문의 내용, 첨부 자료</td></tr>
+      <tr><td>작업 진행 시</td><td>사업자 정보(상호·대표자·사업자등록번호·주소), 작업에 필요한 자료(로고·사진·텍스트 등)</td></tr>
+      <tr><td>자동 수집</td><td>별도의 회원가입·로그인 기능이 없으며, 회사는 쿠키나 접속 기록을 수집·이용하지 않습니다.</td></tr>
+    </table>
+
+    <h3>2. 개인정보의 수집·이용 목적</h3>
+    <ul>
+      <li>문의 응대 및 상담</li>
+      <li>서비스 제공 계약의 체결·이행·관리, 작업물 전달</li>
+      <li>대금 청구·정산 및 관련 법령상 의무 이행</li>
+    </ul>
+
+    <h3>3. 보유 및 이용 기간</h3>
+    <p>수집한 개인정보는 목적을 달성한 때 지체 없이 파기합니다. 다만 전자상거래 등에서의 계약·대금 결제 기록은 관련 법령에 따라 일정 기간 보관할 수 있습니다.</p>
+    <ul>
+      <li>문의 기록: 응대 완료 후 6개월</li>
+      <li>계약·결제 관련 기록: 5년 (전자상거래법)</li>
+      <li>이용자가 직접 삭제를 요청한 자료: 요청 즉시 파기</li>
+    </ul>
+
+    <h3>4. 개인정보의 제3자 제공</h3>
+    <p>회사는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 결제·거래 관리가 크몽 등 외부 플랫폼을 통해 이루어지는 경우, 해당 플랫폼의 약관과 개인정보처리방침이 적용됩니다.</p>
+
+    <h3>5. 개인정보 처리의 위탁</h3>
+    <p>현재 개인정보 처리를 외부에 위탁하고 있지 않습니다. 위탁이 필요한 경우 사전에 본 방침을 통해 공개합니다.</p>
+
+    <h3>6. 이용자의 권리</h3>
+    <p>이용자는 언제든지 자신의 개인정보에 대한 열람·정정·삭제·처리정지를 요청할 수 있습니다. 요청은 아래 문의처로 보내주시면 지체 없이 조치합니다.</p>
+
+    <h3>7. 개인정보의 안전성 확보 조치</h3>
+    <ul>
+      <li>개인정보에 접근할 수 있는 인원을 최소한으로 제한합니다.</li>
+      <li>작업이 끝난 자료는 전달 후 정리하고, 요청이 있으면 즉시 삭제합니다.</li>
+    </ul>
+
+    <h3>8. 개인정보 보호 책임자 및 문의처</h3>
+    <p>책임자: 김규 (대표) · 이메일: <a href="mailto:worldtripperq@gmail.com" style="color:#B8341E">worldtripperq@gmail.com</a></p>
+
+    <h3>9. 고지의 의무</h3>
+    <p>본 방침의 내용이 변경되는 경우, 변경 사항을 이 페이지를 통해 안내합니다.</p>
+
+    <p style="margin-top:18px;color:#8B8177">공고일: 2026년 12월 15일 · 시행일: 2026년 12월 15일</p>
+  </div>
+</dialog>
+
+<script>
+  // header shadow
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('is-stuck', window.scrollY > 8);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // reveal on scroll
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(el => el.classList.add('is-shown'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('is-shown'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach((el, i) => { el.style.transitionDelay = Math.min(i % 4, 3) * 60 + 'ms'; io.observe(el); });
+  }
+
+  // dialogs
+  const dialogs = { terms: document.getElementById('dlg-terms'), privacy: document.getElementById('dlg-privacy') };
+  document.querySelectorAll('[data-open]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const d = dialogs[btn.dataset.open];
+      if (d && typeof d.showModal === 'function') d.showModal();
+    });
+  });
+  Object.values(dialogs).forEach(d => {
+    if (!d) return;
+    d.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => d.close()));
+    d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  });
+</script>
+</body>
+</html>
