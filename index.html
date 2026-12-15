@@ -168,6 +168,7 @@
 
   /* ---------- section basics ---------- */
   section{position:relative}
+  section[id]{scroll-margin-top:84px}
   .sec{padding:96px 0}
   .sec-alt{background:#fff; border-top:1px solid var(--line-soft); border-bottom:1px solid var(--line-soft)}
   .sec-head{max-width:640px}
@@ -231,11 +232,10 @@
   .step{padding:28px 22px 0 0; border-right:1px solid var(--line); position:relative}
   .step:last-child{border-right:0}
   .step:not(:first-child){padding-left:26px}
-  .step-no{font-size:12px; font-weight:800; letter-spacing:.1em; color:var(--accent)}
+  .step-no{font-size:12px; font-weight:800; letter-spacing:.1em; color:var(--accent); display:flex; align-items:center; gap:8px}
+  .step-no::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); flex:none}
   .step h3{margin-top:12px; font-size:17px; font-weight:800; letter-spacing:-.03em}
   .step p{margin-top:9px; font-size:13.5px; line-height:1.7; color:var(--body)}
-  .step::before{content:""; position:absolute; top:-1px; left:0; width:0; height:1px; background:var(--accent); transition:width .5s ease}
-  .step.is-shown::before{width:100%}
   .process-note{margin-top:34px; display:inline-flex; align-items:center; gap:9px; font-size:13.5px; color:var(--body);
     background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 16px}
   .process-note svg{width:15px; height:15px; color:var(--accent); flex:none}
@@ -315,7 +315,7 @@
   .reveal.is-shown{opacity:1; transform:none}
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
-    .reveal,.step::before{transition:none !important; opacity:1 !important; transform:none !important}
+    .reveal{transition:none !important; opacity:1 !important; transform:none !important}
     .case:hover,.svc:hover,.btn:hover,.header-cta:hover{transform:none !important}
   }
 
@@ -362,6 +362,8 @@
     .case-media{height:250px}
     .phone{height:224px; width:120px; margin-top:38px}
     .contact{padding:68px 0 60px}
+    .contact-actions{flex-direction:column; align-items:stretch}
+    .contact-actions .btn{width:100%}
     .contact-card{padding:22px}
     .footer-top{flex-direction:column; gap:16px}
     .dlg-body{padding:20px}
